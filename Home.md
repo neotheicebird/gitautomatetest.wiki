@@ -12,5 +12,5 @@ git remote add origin  https://neotheicebird:d83c47359839df3a63808a44b0c41cd92b6
 # Once this is set we can do
 git push
 
-# git wont worry about username or passwords in this bash session anymore.
+# git wont worry about username or passwords in this repo anymore.
 ```
