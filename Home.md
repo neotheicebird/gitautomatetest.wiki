@@ -14,3 +14,8 @@ git push
 
 # git wont worry about username or passwords in this repo anymore.
 ```
+
+Test-2
+
+Use GitPython to do the same thing as Test-1
+[solution](https://github.com/neotheicebird/gitautomatetest/blob/master/git_push.py)
